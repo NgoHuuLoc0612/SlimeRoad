@@ -12,10 +12,7 @@
 - [Deployment](#deployment)
 - [Contributing](#contributing)
 - [Troubleshooting](#troubleshooting)
-- [Screenshots](#screenshots)
-- [Credits](#credits)
 - [License](#license)
-- [Contact](#contact)
 
 ## Overview
 SlimeRoad is an exciting Unity-based mobile game where players control adorable slimes navigating through challenging road adventures. The game combines fast-paced gameplay with vibrant visuals and integrated monetization features. This repository contains the complete Unity project source code, assets, scripts, and build configurations for cross-platform deployment on iOS and Android devices.
